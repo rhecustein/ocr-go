@@ -1,0 +1,305 @@
+           10/02/2024 14:32:45
+                                                                                          Transaction History
+          Company                                       : PT KIMIA FARMA APOTEK
+          Account                                       : 0001401300025640 - KIMIA FARMA APOTEK
+          Account Organization Unit                     : KC Jakarta Harmoni
+          Period                                        : 01-Jan-2024 - 31-Jan-2024
+          Starting Balance                              : IDR    0.00
+          Ending Balance                                : IDR    0.00
+          Total Transaction Debit                       : 28
+          Total Transaction Credit                      : 77
+          Page                                          : 1 of 4
+          No.    Posting Date  Posting Time    Eff Date       Eff Time                    Description                        Debit              Credit               Balance                  Ref No.
+           1        01/01        02:01:52        01/01        02:01:52    200714638693874APOTEK KIMIA FARMA - KF             0.00            141,584.00             141,584.00        24010196259998204718
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+           2        01/01        23:59:59        01/01        23:59:59    DARI 1401300025640 KE 1401300025577             141,584.00             0.00                  0.00             2401019946      0035
+           3        02/01        03:22:02        02/01        03:22:02    200714638693874APOTEK KIMIA FARMA - KF             0.00            252,348.00             252,348.00        24010296259998531237
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+           4        02/01        23:59:59        02/01        23:59:59    DARI 1401300025640 KE 1401300025577             252,348.00             0.00                  0.00             2401029946      0016
+           5        03/01        02:18:19        03/01        02:18:19    200714635866783APOTEK KIMIA FARMA - KF             0.00            237,420.00             237,420.00        24010396259998832417
+                                                                          J 200714635866783|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+           6        03/01        02:18:21        03/01        02:18:21    200714638693874APOTEK KIMIA FARMA - KF             0.00            184,668.00             422,088.00        24010396259998832485
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+           7        03/01        23:59:59        03/01        23:59:59    DARI 1401300025640 KE 1401300025577             422,088.00             0.00                  0.00             2401039946      0013
+           8        04/01        02:30:44        04/01        02:30:44    200714602026280APOTEK KIMIA FARMA - KF             0.00            720,630.00             720,630.00        24010496259999148297
+                                                                          F 200714602026280|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+           9        04/01        02:30:48        04/01        02:30:48    200714760390212APOTEK KIMIA FARMA - KF             0.00             22,171.00             742,801.00        24010496259999148455
+                                                                          0 200714760390212|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          10        04/01        02:30:50        04/01        02:30:50    200714831838814APOTEK KIMIA FARMA - KF             0.00             87,716.00             830,517.00        24010496259999148579
+                                                                          B 200714831838814|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          11        04/01        23:59:59        04/01        23:59:59    DARI 1401300025640 KE 1401300025577             830,517.00             0.00                  0.00             2401049946      0013
+          12        06/01        02:30:58        06/01        02:30:58    200714602024424APOTEK KIMIA FARMA - KF             0.00            427,027.00             427,027.00        24010696259999799707
+                                                                          C 200714602024424|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          13        06/01        02:30:59        06/01        02:30:59    200714635866783APOTEK KIMIA FARMA - KF             0.00            237,600.00             664,627.00        24010696259999799742
+                                                                          J 200714635866783|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          14        06/01        02:30:59        06/01        02:30:59    200714635639781APOTEK KIMIA FARMA - KF             0.00            108,801.00             773,428.00        24010696259999799733
+                                                                          M 200714635639781|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          15        06/01        02:31:00        06/01        02:31:00    200714638693874APOTEK KIMIA FARMA - KF             0.00            401,053.00            1,174,481.00       24010696259999799829
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          16        06/01        23:59:59        06/01        23:59:59    DARI 1401300025640 KE 1401300025577            1,174,481.00            0.00                  0.00             2401069946      0011
+          17        07/01        02:28:26        07/01        02:28:26    200714635866783APOTEK KIMIA FARMA - KF             0.00            117,044.00             117,044.00        24010796259990138953
+                                                                          J 200714635866783|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          18        07/01        23:59:59        07/01        23:59:59    DARI 1401300025640 KE 1401300025577             117,044.00             0.00                  0.00             2401079946      0010
+          19        08/01        02:31:47        08/01        02:31:47    200714602024424APOTEK KIMIA FARMA - KF             0.00            405,900.00             405,900.00        24010896259990471008
+                                                                          C 200714602024424|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          20        08/01        02:31:49        08/01        02:31:49    200714638693874APOTEK KIMIA FARMA - KF             0.00            485,100.00             891,000.00        24010896259990471117
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          21        08/01        02:31:51        08/01        02:31:51    200714760390212APOTEK KIMIA FARMA - KF             0.00             31,868.00             922,868.00        24010896259990471210
+                                                                          0 200714760390212|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          22        08/01        02:31:54        08/01        02:31:54    200714831838814APOTEK KIMIA FARMA - KF             0.00             92,391.00            1,015,259.00       24010896259990471373
+                                                                          B 200714831838814|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          23        08/01        23:59:59        08/01        23:59:59    DARI 1401300025640 KE 1401300025577            1,015,259.00            0.00                  0.00             2401089946      0019
+          24        09/01        02:54:02        09/01        02:54:02    200714769107149APOTEK KIMIA FARMA - KF             0.00            697,427.00             697,427.00        24010996259990803932
+                                                                          0 200714769107149|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          25        09/01        23:59:59        09/01        23:59:59    DARI 1401300025640 KE 1401300025577             697,427.00             0.00                  0.00             2401099946      0017
+          26        10/01        02:27:00        10/01        02:27:00    200714635866783APOTEK KIMIA FARMA - KF             0.00             57,854.00             57,854.00         24011096259991130171
+                                                                          J 200714635866783|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          27        10/01        02:27:02        10/01        02:27:02    200714638693874APOTEK KIMIA FARMA - KF             0.00            261,589.00             319,443.00        24011096259991130253
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          28        10/01        23:59:59        10/01        23:59:59    DARI 1401300025640 KE 1401300025577             319,443.00             0.00                  0.00             2401109946      0015
+          29        11/01        02:29:04        11/01        02:29:04    200714602026280APOTEK KIMIA FARMA - KF             0.00             96,034.00             96,034.00         24011196259991462200
+                                                                          F 200714602026280|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          30        11/01        02:29:06        11/01        02:29:06    200714638693874APOTEK KIMIA FARMA - KF             0.00            140,449.00             236,483.00        24011196259991462258
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          31        11/01        02:29:06        11/01        02:29:06    200714638693874APOTEK KIMIA FARMA - KF             0.00             85,251.00             321,734.00        24011196259991462255
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          32        11/01        02:29:09        11/01        02:29:09    200714760390212APOTEK KIMIA FARMA - KF             0.00            115,462.00             437,196.00        24011196259991462335
+                                                                          0 200714760390212|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          33        11/01        23:59:59        11/01        23:59:59    DARI 1401300025640 KE 1401300025577             437,196.00             0.00                  0.00             2401119946      0018
+                                                                                          Transaction History
+          Company                                       : PT KIMIA FARMA APOTEK
+          Account                                       : 0001401300025640 - KIMIA FARMA APOTEK
+          Account Organization Unit                     : KC Jakarta Harmoni
+          Period                                        : 01-Jan-2024 - 31-Jan-2024
+          Starting Balance                              : IDR    0.00
+          Ending Balance                                : IDR    0.00
+          Total Transaction Debit                       : 28
+          Total Transaction Credit                      : 77
+          Page                                          : 2 of 4
+          No.    Posting Date  Posting Time    Eff Date       Eff Time                    Description                        Debit              Credit               Balance                  Ref No.
+          34        12/01        02:20:35        12/01        02:20:35    200714636915060APOTEK KIMIA FARMA - KF             0.00            293,409.00             293,409.00        24011296259991796703
+                                                                          0 200714636915060|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          35        12/01        02:20:35        12/01        02:20:35    200714638693874APOTEK KIMIA FARMA - KF             0.00            134,640.00             428,049.00        24011296259991796732
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          36        12/01        23:59:59        12/01        23:59:59    DARI 1401300025640 KE 1401300025577             428,049.00             0.00                  0.00             2401129946      0013
+          37        14/01        02:15:33        14/01        02:15:33    200714602026280APOTEK KIMIA FARMA - KF             0.00            200,389.00             200,389.00        24011496259992479374
+                                                                          F 200714602026280|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          38        14/01        02:15:34        14/01        02:15:34    200714638693874APOTEK KIMIA FARMA - KF             0.00            758,573.00             958,962.00        24011496259992479449
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          39        14/01        02:15:34        14/01        02:15:34    200714638693874APOTEK KIMIA FARMA - KF             0.00            130,750.00            1,089,712.00       24011496259992479452
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          40        14/01        02:15:35        14/01        02:15:35    200714760390212APOTEK KIMIA FARMA - KF             0.00            330,180.00            1,419,892.00       24011496259992479500
+                                                                          0 200714760390212|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          41        14/01        02:15:35        14/01        02:15:35    200714760390212APOTEK KIMIA FARMA - KF             0.00            171,478.00            1,591,370.00       24011496259992479498
+                                                                          0 200714760390212|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          42        14/01        02:15:37        14/01        02:15:37    200714831838814APOTEK KIMIA FARMA - KF             0.00            229,344.00            1,820,714.00       24011496259992479591
+                                                                          B 200714831838814|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          43        14/01        23:59:59        14/01        23:59:59    DARI 1401300025640 KE 1401300025577            1,820,714.00            0.00                  0.00             2401149946      0008
+          44        15/01        02:19:44        15/01        02:19:44    200714635866783APOTEK KIMIA FARMA - KF             0.00             95,948.00             95,948.00         24011596259992819944
+                                                                          J 200714635866783|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          45        15/01        02:19:47        15/01        02:19:47    200714638693874APOTEK KIMIA FARMA - KF             0.00            141,172.00             237,120.00        24011596259992820011
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          46        15/01        23:59:59        15/01        23:59:59    DARI 1401300025640 KE 1401300025577             237,120.00             0.00                  0.00             2401159946      0015
+          47        16/01        02:45:24        16/01        02:45:24    200714635866783APOTEK KIMIA FARMA - KF             0.00            319,557.00             319,557.00        24011696259993154959
+                                                                          J 200714635866783|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          48        16/01        02:45:26        16/01        02:45:26    200714638693874APOTEK KIMIA FARMA - KF             0.00            344,397.00             663,954.00        24011696259993155000
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          49        16/01        02:45:26        16/01        02:45:26    200714638693874APOTEK KIMIA FARMA - KF             0.00             21,067.00             685,021.00        24011696259993154997
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          50        16/01        23:59:59        16/01        23:59:59    DARI 1401300025640 KE 1401300025577             685,021.00             0.00                  0.00             2401169946      0017
+          51        18/01        02:47:51        18/01        02:47:51    200714638693874APOTEK KIMIA FARMA - KF             0.00            142,817.00             142,817.00        24011896259993815050
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          52        18/01        23:59:59        18/01        23:59:59    DARI 1401300025640 KE 1401300025577             142,817.00             0.00                  0.00             2401189946      0020
+          53        19/01        02:22:33        19/01        02:22:33    200714638693874APOTEK KIMIA FARMA - KF             0.00            410,287.00             410,287.00        24011996259994139938
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          54        19/01        02:22:35        19/01        02:22:35    200714760390212APOTEK KIMIA FARMA - KF             0.00             71,849.00             482,136.00        24011996259994139996
+                                                                          0 200714760390212|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          55        19/01        02:22:38        19/01        02:22:38    200714831838814APOTEK KIMIA FARMA - KF             0.00            185,130.00             667,266.00        24011996259994140084
+                                                                          B 200714831838814|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          56        19/01        23:59:59        19/01        23:59:59    DARI 1401300025640 KE 1401300025577             667,266.00             0.00                  0.00             2401199946      0020
+          57        20/01        02:36:36        20/01        02:36:36    200714635866783APOTEK KIMIA FARMA - KF             0.00            993,507.00             993,507.00        24012096259994484788
+                                                                          J 200714635866783|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          58        20/01        02:36:36        20/01        02:36:36    200714635866783APOTEK KIMIA FARMA - KF             0.00             97,404.00            1,090,911.00       24012096259994484791
+                                                                          J 200714635866783|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          59        20/01        02:36:38        20/01        02:36:38    200714638693874APOTEK KIMIA FARMA - KF             0.00            136,714.00            1,227,625.00       24012096259994484845
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          60        20/01        23:59:59        20/01        23:59:59    DARI 1401300025640 KE 1401300025577            1,227,625.00            0.00                  0.00             2401209946      0010
+          61        21/01        02:22:04        21/01        02:22:04    200714638693874APOTEK KIMIA FARMA - KF             0.00            117,446.00             117,446.00        24012196259994824423
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          62        21/01        02:22:04        21/01        02:22:04    200714638693874APOTEK KIMIA FARMA - KF             0.00             85,764.00             203,210.00        24012196259994824420
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          63        21/01        02:22:05        21/01        02:22:05    200714760390212APOTEK KIMIA FARMA - KF             0.00            216,656.00             419,866.00        24012196259994824481
+                                                                          0 200714760390212|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          64        21/01        23:59:59        21/01        23:59:59    DARI 1401300025640 KE 1401300025577             419,866.00             0.00                  0.00             2401219946      0008
+          65        22/01        02:13:33        22/01        02:13:33    200714635639781APOTEK KIMIA FARMA - KF             0.00            143,236.00             143,236.00        24012296259995171365
+                                                                          M 200714635639781|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+                                                                                          Transaction History
+          Company                                       : PT KIMIA FARMA APOTEK
+          Account                                       : 0001401300025640 - KIMIA FARMA APOTEK
+          Account Organization Unit                     : KC Jakarta Harmoni
+          Period                                        : 01-Jan-2024 - 31-Jan-2024
+          Starting Balance                              : IDR    0.00
+          Ending Balance                                : IDR    0.00
+          Total Transaction Debit                       : 28
+          Total Transaction Credit                      : 77
+          Page                                          : 3 of 4
+          No.    Posting Date  Posting Time    Eff Date       Eff Time                    Description                        Debit              Credit               Balance                  Ref No.
+          66        22/01        02:13:35        22/01        02:13:35    200714638693874APOTEK KIMIA FARMA - KF             0.00            141,875.00             285,111.00        24012296259995171422
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          67        22/01        02:13:35        22/01        02:13:35    200714638693874APOTEK KIMIA FARMA - KF             0.00            138,600.00             423,711.00        24012296259995171418
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          68        22/01        02:13:40        22/01        02:13:40    200714831838814APOTEK KIMIA FARMA - KF             0.00             80,001.00             503,712.00        24012296259995171651
+                                                                          B 200714831838814|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          69        22/01        23:59:59        22/01        23:59:59    DARI 1401300025640 KE 1401300025577             503,712.00             0.00                  0.00             2401229946      0015
+          70        23/01        02:28:21        23/01        02:28:21    200714635865850APOTEK KIMIA FARMA - KF             0.00            427,911.00             427,911.00        24012396259995515628
+                                                                          C 200714635865850|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          71        23/01        02:28:21        23/01        02:28:21    200714635866783APOTEK KIMIA FARMA - KF             0.00            148,351.00             576,262.00        24012396259995515631
+                                                                          J 200714635866783|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          72        23/01        02:28:23        23/01        02:28:23    200714638693874APOTEK KIMIA FARMA - KF             0.00            279,649.00             855,911.00        24012396259995515684
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          73        23/01        23:59:59        23/01        23:59:59    DARI 1401300025640 KE 1401300025577             855,911.00             0.00                  0.00             2401239946      0013
+          74        24/01        02:31:17        24/01        02:31:17    200714635866783APOTEK KIMIA FARMA - KF             0.00            395,604.00             395,604.00        24012496259995836529
+                                                                          J 200714635866783|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          75        24/01        02:31:17        24/01        02:31:17    200714635865850APOTEK KIMIA FARMA - KF             0.00             31,250.00             426,854.00        24012496259995836527
+                                                                          C 200714635865850|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          76        24/01        02:31:21        24/01        02:31:21    200714760390212APOTEK KIMIA FARMA - KF             0.00             92,070.00             518,924.00        24012496259995836607
+                                                                          0 200714760390212|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          77        24/01        23:59:59        24/01        23:59:59    DARI 1401300025640 KE 1401300025577             518,924.00             0.00                  0.00             2401249946      0016
+          78        25/01        02:33:21        25/01        02:33:21    200714602026280APOTEK KIMIA FARMA - KF             0.00            190,801.00             190,801.00        24012596259996187378
+                                                                          F 200714602026280|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          79        25/01        02:33:21        25/01        02:33:21    200714635866783APOTEK KIMIA FARMA - KF             0.00             90,476.00             281,277.00        24012596259996187398
+                                                                          J 200714635866783|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          80        25/01        02:33:21        25/01        02:33:21    200714635639781APOTEK KIMIA FARMA - KF             0.00             34,572.00             315,849.00        24012596259996187395
+                                                                          M 200714635639781|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          81        25/01        02:33:23        25/01        02:33:23    200714638693874APOTEK KIMIA FARMA - KF             0.00            212,251.00             528,100.00        24012596259996187504
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          82        25/01        23:59:59        25/01        23:59:59    DARI 1401300025640 KE 1401300025577             528,100.00             0.00                  0.00             2401259946      0018
+          83        26/01        03:05:16        26/01        03:05:16    200714831838814APOTEK KIMIA FARMA - KF             0.00            220,235.00             220,235.00        24012696259996531591
+                                                                          B 200714831838814|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          84        26/01        23:59:59        26/01        23:59:59    DARI 1401300025640 KE 1401300025577             220,235.00             0.00                  0.00             2401269946      0013
+          85        27/01        02:49:16        27/01        02:49:16    200714635866783APOTEK KIMIA FARMA - KF             0.00            170,450.00             170,450.00        24012796259996867614
+                                                                          J 200714635866783|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          86        27/01        23:59:59        27/01        23:59:59    DARI 1401300025640 KE 1401300025577             170,450.00             0.00                  0.00             2401279946      0009
+          87        28/01        02:34:42        28/01        02:34:42    200714602024424APOTEK KIMIA FARMA - KF             0.00            170,769.00             170,769.00        24012896259997220235
+                                                                          C 200714602024424|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          88        28/01        02:34:44        28/01        02:34:44    200714638693874APOTEK KIMIA FARMA - KF             0.00            334,471.00             505,240.00        24012896259997220302
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          89        28/01        02:34:44        28/01        02:34:44    200714638693874APOTEK KIMIA FARMA - KF             0.00            279,061.00             784,301.00        24012896259997220304
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          90        28/01        02:34:44        28/01        02:34:44    200714638693874APOTEK KIMIA FARMA - KF             0.00            214,548.00             998,849.00        24012896259997220307
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          91        28/01        02:34:46        28/01        02:34:46    200714760390212APOTEK KIMIA FARMA - KF             0.00            153,598.00            1,152,447.00       24012896259997220402
+                                                                          0 200714760390212|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          92        28/01        23:59:59        28/01        23:59:59    DARI 1401300025640 KE 1401300025577            1,152,447.00            0.00                  0.00             2401289946      0010
+          93        29/01        02:30:16        29/01        02:30:16    200714638693874APOTEK KIMIA FARMA - KF             0.00            1,521,546.00          1,521,546.00       24012996259997574709
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          94        29/01        23:59:59        29/01        23:59:59    DARI 1401300025640 KE 1401300025577            1,521,546.00            0.00                  0.00             2401299946      0021
+          95        30/01        02:39:55        30/01        02:39:55    200714602026280APOTEK KIMIA FARMA - KF             0.00            229,655.00             229,655.00        24013096259997923152
+                                                                          F 200714602026280|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          96        30/01        23:59:59        30/01        23:59:59    DARI 1401300025640 KE 1401300025577             229,655.00             0.00                  0.00             2401309946      0016
+          97        31/01        02:47:08        31/01        02:47:08    200714602026280APOTEK KIMIA FARMA - KF             0.00            198,075.00             198,075.00        24013196259998273282
+                                                                          F 200714602026280|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          98        31/01        02:47:08        31/01        02:47:08    200714636915060APOTEK KIMIA FARMA - KF             0.00            154,219.00             352,294.00        24013196259998273292
+                                                                          0 200714636915060|APOTEK KIMIA
+                                                                                          Transaction History
+          Company                                       : PT KIMIA FARMA APOTEK
+          Account                                       : 0001401300025640 - KIMIA FARMA APOTEK
+          Account Organization Unit                     : KC Jakarta Harmoni
+          Period                                        : 01-Jan-2024 - 31-Jan-2024
+          Starting Balance                              : IDR    0.00
+          Ending Balance                                : IDR    0.00
+          Total Transaction Debit                       : 28
+          Total Transaction Credit                      : 77
+          Page                                          : 4 of 4
+          No.    Posting Date  Posting Time    Eff Date       Eff Time                    Description                        Debit              Credit               Balance                  Ref No.
+                                                                          FARMA - KF SETTLEMENT EDCMTI
+          99        31/01        02:47:09        31/01        02:47:09    200714638693874APOTEK KIMIA FARMA - KF             0.00            832,291.00            1,184,585.00       24013196259998273308
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          100       31/01        02:47:09        31/01        02:47:09    200714638693874APOTEK KIMIA FARMA - KF             0.00            547,699.00            1,732,284.00       24013196259998273306
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          101       31/01        02:47:09        31/01        02:47:09    200714638693874APOTEK KIMIA FARMA - KF             0.00             92,533.00            1,824,817.00       24013196259998273307
+                                                                          0 200714638693874|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          102       31/01        02:47:10        31/01        02:47:10    200714760390212APOTEK KIMIA FARMA - KF             0.00            121,612.00            1,946,429.00       24013196259998273330
+                                                                          0 200714760390212|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          103       31/01        02:47:10        31/01        02:47:10    200714760390212APOTEK KIMIA FARMA - KF             0.00             92,205.00            2,038,634.00       24013196259998273331
+                                                                          0 200714760390212|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          104       31/01        02:47:13        31/01        02:47:13    200714831838814APOTEK KIMIA FARMA - KF             0.00            103,503.00            2,142,137.00       24013196259998273369
+                                                                          B 200714831838814|APOTEK KIMIA FARMA -
+                                                                          KF SETTLEMENT EDCMTI
+          105       31/01        23:59:59        31/01        23:59:59    DARI 1401300025640 KE 1401300025577            2,142,137.00            0.00                  0.00             2401319946      0018
+                                                            Total                                                        18,878,982.00      18,878,982.00

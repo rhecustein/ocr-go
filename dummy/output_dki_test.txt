@@ -1,0 +1,16 @@
+                                                           Laporan Rekening Koran
+                                                         (Account Statement Report)
+      Account No                   70109064802 IDR PT KIMIA FARMA APOTEK
+      Period                       01 Jan 2024 - 31 Jan 2024
+      Currency                     IDR
+      Branch                       CABANG SYARIAH WAHID HASYIM
+       Posting Date              Remark               Reference No                 Debit                   Credit                     Balance
+       Jan 01, 2024 21:   PEMBEBANAN BIAYA                000000065                      25,000.00                    0.00                       41,925.00
+       25:06 WIB          ADMIN
+      No of Debit                         1
+      Total Amount Debited                25,000.00
+      No of Credit                        0
+      Total Amount Credited               0.00
+      Opening Balance                     66,925.00
+      Closing Balance                     41,925.00
+      Printed by       MAKERKEU, Feb 01, 2024 11:01:43

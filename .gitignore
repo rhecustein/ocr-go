@@ -1,0 +1,54 @@
+# code coverage
+coverage
+*.lcov
+
+# build
+build/
+
+# cert
+cert/
+
+# config
+config.yaml
+config.docker.yaml
+config.dev.yaml
+docker-compose.yaml
+docker-compose.dev.yaml
+Dockerfile
+
+# secrets
+secrets/
+
+# logs
+logs
+_.log
+report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
+
+# dotenv environment variable files
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# caches
+.cache
+
+# IntelliJ based IDEs
+.idea
+.vscode
+
+# Finder (MacOS) folder config
+.DS_Store
+Footer
+
+# Windows  thumbnail cache files
+Thumbs.db
+
+# Air
+tmp/
+dev/*
+dev/air.toml
+.tmp/
+.dev/*
+!.dev/air.toml

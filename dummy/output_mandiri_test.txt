@@ -1,0 +1,666 @@
+                                                                                                         Rekening Koran
+                                                                                                     (Account Statement)
+         Periode                                         : From                                      01 Jan 2024
+                                                           To                                        31 Jan 2024
+         Account No                                     : 1560006875217 IDR KIMIA FARMA APOTIK  BO BEKASI
+         Currency                                       : IDR
+         Branch                                         : 15626
+         Opening Balance                                : 23,297,248.25
+           Date & Time               Value Date                           Description                             Reference No.                      Debit                    Credit                         Balance
+               01/01/2024              01/01/2024          Gigi kf mgt febri                                  -                                                0.00             285,000.00                            23,582,248.25
+                13:47:26                                   MCM InhouseTrf  DARI AZIZAH
+                                                           OKTAFIANI Gigi kf mgt febri99101
+               01/01/2024              01/01/2024          20240101BNINIDJA010O0251547686                     -                                                0.00           1,095,000.00                            24,677,248.25
+                15:18:38                                   BNINIDJA/DWI YULIANTA
+                                                           000354067999102
+               02/01/2024              02/01/2024          KLINIK KF Wisma Asri 31122023                      -                                                0.00             815,000.00                            25,492,248.25
+                12:08:37                                   Setor Tunai  KLINIK KF Wisma Asri
+                                                           31122023 0715622
+               02/01/2024              02/01/2024          klinik KF Wisma Asri 30122023                      -                                                0.00             365,000.00                            25,857,248.25
+                12:11:10                                   Setor Tunai  klinik KF Wisma Asri
+                                                           30122023 0715622
+               02/01/2024              02/01/2024          KLINIK KF Wisma Asri 29122023                      -                                                0.00             975,000.00                            26,832,248.25
+                12:11:51                                   Setor Tunai  KLINIK KF Wisma Asri
+                                                           29122023 0715622
+               02/01/2024              02/01/2024          BO MG 4 BEKASI       BEKASI                        BEKASI                                           0.00          31,081,467.00                            57,913,715.25
+                17:17:05                                   BEKASI              MCM InhouseTrf  DARI
+                                                           KIMIA FARMA APOTEK Transfer Fee
+                                                           BEKASI99102
+               03/01/2024              03/01/2024          klinik kf wisma asri 02012024                      -                                                0.00             770,000.00                            58,683,715.25
+                11:14:24                                   Setor Tunai  klinik kf wisma asri
+                                                           02012024 0715622
+               03/01/2024              03/01/2024          medicine pocket      123                 123       123                                    4,245,741.00                       0.00                          54,437,974.25
+                17:20:16                                   MCM InhouseTrf  KE SOLOCONE
+                                                           INDUSTRY Transfer Fee         12399102
+               04/01/2024              04/01/2024          klinik kf wisma asri 03012024                      -                                                0.00             440,000.00                            54,877,974.25
+                10:43:29                                   Setor Tunai  klinik kf wisma asri
+                                                           03012024 0715622
+               04/01/2024              04/01/2024          pc jgc 261223        123                 123       123                                      516,800.00                       0.00                          54,361,174.25
+                16:19:27                                   MCM InhouseTrf  KE TOMMY BAGUS
+                                                           PRABOWO Transfer Fee         12399102
+               04/01/2024              04/01/2024          pm jtrhayu 261223    123                 123       123                                      886,000.00                       0.00                          53,475,174.25
+                16:19:31                                   MCM InhouseTrf  KE ALVERA KOLESI
+                                                           Transfer Fee         12399102
+               04/01/2024              04/01/2024          pc mekarsari 261223  123                 123       123                                      700,500.00                       0.00                          52,774,674.25
+                16:19:36                                   MCM InhouseTrf  KE AMILIA CITRA
+                                                           SARI Transfer Fee         12399102
+               04/01/2024              04/01/2024          pm kranggan 261223   123                 123       123                                    2,471,500.00                       0.00                          50,303,174.25
+                16:19:40                                   MCM InhouseTrf  KE SHINTA YULIZIA
+                                                           Transfer Fee         12399102
+               04/01/2024              04/01/2024          listrik app          123                 123       123                                   24,100,221.00                       0.00                          26,202,953.25
+                16:19:47                                   MCM InhouseTrf  KE AGUS GUNAWAN
+                                                           Transfer Fee         12399102
+               05/01/2024              05/01/2024          klinik kf wisma asri 04012024                      -                                                0.00             770,000.00                            26,972,953.25
+                11:07:11                                   Setor Tunai  klinik kf wisma asri
+                                                           04012024 0715622
+                                                                                                                   Page 1 of 12
+                                                                                                            Rekening Koran
+                                                                                                        (Account Statement)
+         Periode                                          : From                                        01 Jan 2024
+                                                            To                                          31 Jan 2024
+         Account No                                       : 1560006875217 IDR KIMIA FARMA APOTIK  BO BEKASI
+         Currency                                         : IDR
+         Branch                                           : 15626
+            Date & Time               Value Date                            Description                             Reference No.                        Debit                    Credit                          Balance
+               05/01/2024               05/01/2024          20240105DANAIDJ1010O9957263114                       -                                                 0.00           1,200,000.00                             28,172,953.25
+                 13:02:14                                   DANAIDJ1/ANNISA DWI HASTUTI
+                                                            628784516916099102
+               05/01/2024               05/01/2024          pc jgc 311223        123                 123         123                                     2,125,400.00                        0.00                          26,047,553.25
+                 13:57:33                                   MCM InhouseTrf  KE TOMMY BAGUS
+                                                            PRABOWO Transfer Fee         12399102
+               05/01/2024               05/01/2024          mariam drg kf mgt                                    -                                                 0.00              210,000.00                            26,257,553.25
+                 15:59:43                                   MCM InhouseTrf  DARI NURUL ASYIFA
+                                                            mariam drg kf mgt99101
+               08/01/2024               08/01/2024          klinik kf wisma asri 050124              Setor       -                                                 0.00              770,000.00                            27,027,553.25
+                 12:16:24                                   Tunai  klinik kf wisma asri 050124
+                                                            0715622
+               08/01/2024               08/01/2024          klinik kf wisma asri 060124              Setor       -                                                 0.00              770,000.00                            27,797,553.25
+                 12:17:12                                   Tunai  klinik kf wisma asri 060124
+                                                            0715622
+               08/01/2024               08/01/2024          bs dika acara 80124  123                 123         123                                     2,000,000.00                        0.00                          25,797,553.25
+                 17:29:48                                   MCM InhouseTrf  KE DIKA YULIA
+                                                            ANDIKA SARI Transfer Fee
+                                                            12399102
+               09/01/2024               09/01/2024          BO MG 1 BEKASI       BEKASI                          BEKASI                                            0.00          26,713,750.00                             52,511,303.25
+                 12:24:04                                   BEKASI              MCM InhouseTrf  DARI
+                                                            KIMIA FARMA APOTEK Transfer Fee
+                                                            BEKASI99102
+               09/01/2024               09/01/2024          klinik kf wisma asri 08012024                        -                                                 0.00           1,175,000.00                             53,686,303.25
+                 13:08:41                                   Setor Tunai  klinik kf wisma asri
+                                                            08012024 0715622
+               09/01/2024               09/01/2024          ctk spanduk kfm jan  123                 123         123                                     4,000,000.00                        0.00                          49,686,303.25
+                 13:43:46                                   MCM InhouseTrf  KE DINY Transfer Fee
+                                                            12399102
+               09/01/2024               09/01/2024          biaya ktr bm         123                 123         123                                       424,000.00                        0.00                          49,262,303.25
+                 13:43:51                                   MCM InhouseTrf  KE DIKA YULIA
+                                                            ANDIKA SARI Transfer Fee
+                                                            12399102
+               09/01/2024               09/01/2024          biaya ktr bm         123                 123         123                                       563,000.00                        0.00                          48,699,303.25
+                 13:43:55                                   MCM InhouseTrf  KE IKSAN MUHARDI
+                                                            Transfer Fee         12399102
+               09/01/2024               09/01/2024          drg kf mgt mirga                                     -                                                 0.00              400,000.00                            49,099,303.25
+                 21:29:39                                   MCM InhouseTrf  DARI NURUL ASYIFA
+                                                            drg kf mgt mirga99101
+               10/01/2024               10/01/2024          CK 308324-NURIYAH / IT 308324                        -                                     20,000,000.00                         0.00                          29,099,303.25
+                 09:31:57                                   Tarik Tunai 00308324 15626
+               10/01/2024               10/01/2024          biaya p emo         123                              -                                       8,135,000.00                        0.00                          20,964,303.25
+                 13:18:40                                   CENAIDJA/YANI WARYANI
+                                                            20240110BMRIIDJA010O993380117199
+                                                            102
+               10/01/2024               10/01/2024          20240110BMRIIDJA010O9933801171                       -                                            2,500.00                       0.00                          20,961,803.25
+                 13:18:40                                   99102
+               10/01/2024               10/01/2024          UUCK BEKASI          BEKASI                          BEKASI                                            0.00          59,023,916.00                             79,985,719.25
+                 18:48:23                                   BEKASI              MCM InhouseTrf  DARI
+                                                            KIMIA FARMA APOTEK Transfer
+                                                                                                                      Page 2 of 12
+                                                                                                                                                 Rekening Koran
+                                                                                                                                           (Account Statement)
+             Periode                                                          : From                                                        01 Jan 2024
+                                                                                 To                                                         31 Jan 2024
+             Account No                                                       : 1560006875217 IDR KIMIA FARMA APOTIK  BO BEKASI
+             Currency                                                         : IDR
+             Branch                                                           : 15626
+                Date & Time                       Value Date                                           Description                                           Reference No.                                     Debit                            Credit                                     Balance
+                                                                                 Fee         BEKASI99102
+                    10/01/2024                       10/01/2024                  OUTSORCH BEKASI      BEKASI                                            BEKASI                                                              0.00             115,714,098.00                                          195,699,817.25
+                      18:48:23                                                   BEKASI              MCM InhouseTrf  DARI
+                                                                                 KIMIA FARMA APOTEK Transfer Fee
+                                                                                 BEKASI99102
+                    11/01/2024                       11/01/2024                  fotocopy            123                                                -                                                        832,500.00                                    0.00                                  194,867,317.25
+                      14:04:11                                                   CENAIDJA/SAKURA JAYA SOLUSI PT
+                                                                                 20240111BMRIIDJA010O993386297499
+                                                                                 102
+                    11/01/2024                       11/01/2024                  20240111BMRIIDJA010O9933862974                                         -                                                            2,500.00                                  0.00                                  194,864,817.25
+                      14:04:11                                                   99102
+                    11/01/2024                       11/01/2024                  biaya apotek         123                 123                           123                                                 15,201,400.00                                      0.00                                  179,663,417.25
+                      14:04:12                                                   MCM InhouseTrf  KE KOPERASI
+                                                                                 KONSUMEN KARYAWAN KIMIA FARM
+                                                                                 Transfer Fee         12399102
+                    11/01/2024                       11/01/2024                  fee dokter kfmgt    123                                                -                                                     7,517,000.00                                     0.00                                  172,146,417.25
+                      14:04:15                                                   CENAIDJA/FITRAH MAKKAH
+                                                                                 20240111BMRIIDJA010O993386297799
+                                                                                 102
+                    11/01/2024                       11/01/2024                  keamanan kop         123                 123                           123                                                 69,135,250.00                                      0.00                                  103,011,167.25
+                      14:04:16                                                   MCM InhouseTrf  KE KOPERASI
+                                                                                 KONSUMEN KARYAWAN KIMIA FARM
+                                                                                 Transfer Fee         12399102
+                    11/01/2024                       11/01/2024                  rumat kf wisma       123                 Online                        -                                                   23,406,500.00                                      0.00                                    79,604,667.25
+                      14:04:19                                                   Trf  458609 1000353505 Transfer Fee
+                                                                                 12399102KIMIA FARMA APOTIK
+                    11/01/2024                       11/01/2024                  Transfer Fee         123                 Transfer                      -                                                            6,500.00                                  0.00                                    79,598,167.25
+                      14:04:19                                                   Fee 99102
+                    11/01/2024                       11/01/2024                  pengharum            123                 123                           123                                                   2,516,012.00                                     0.00                                    77,082,155.25
+                      14:04:20                                                   MCM InhouseTrf  KE CALMIC
+                                                                                 INDONESIA Transfer Fee
+                                                                                 12399102
+                    11/01/2024                       11/01/2024                  KLINIK KF WISMA ASRI 10/1/24                                           -                                                                   0.00                    400,000.00                                         77,482,155.25
+                      14:35:14                                                   Setor Tunai 15692
+                    11/01/2024                       11/01/2024                                                                                         -                                                                   0.00                    480,000.00                                         77,962,155.25
+                      16:56:02                                                   MCM InhouseTrf  DARI DIKA YULIA
+                                                                                 ANDIKA SARI 99101
+                    11/01/2024                       11/01/2024                  beli memoricard cctv 123                 123                           123                                                   8,000,000.00                                     0.00                                    69,962,155.25
+                      17:31:07                                                   MCM InhouseTrf  KE NUR SUSANTO
+                                                                                 Transfer Fee         12399102
+                    12/01/2024                       12/01/2024                  rumdin bm bekasi     123                 123                           123                                                 10,000,000.00                                      0.00                                    59,962,155.25
+                      09:30:50                                                   MCM InhouseTrf  KE INDAH
+                                                                                 WIDYASTUTI Transfer Fee
+                                                                                 12399102
+                    12/01/2024                       12/01/2024                                                                                         -                                                                   0.00                    435,000.00                                         60,397,155.25
+                      13:58:02                                                   1560006875217       5371762510669216
+                                                                                 S1CIB001TE/0000644183/LNK-
+                                                                                                                                                               Page 3 of 12
+                                                                                                                                                 Rekening Koran
+                                                                                                                                           (Account Statement)
+             Periode                                                          : From                                                        01 Jan 2024
+                                                                                 To                                                         31 Jan 2024
+             Account No                                                       : 1560006875217 IDR KIMIA FARMA APOTIK  BO BEKASI
+             Currency                                                         : IDR
+             Branch                                                           : 15626
+                Date & Time                       Value Date                                           Description                                           Reference No.                                     Debit                            Credit                                     Balance
+                                                                                 001000000000999105
+                    12/01/2024                       12/01/2024                  KLINIK KF WISMA ASRI 11/1/24                                           -                                                                   0.00                    290,000.00                                         60,687,155.25
+                      14:29:11                                                   Setor Tunai 15692
+                    13/01/2024                       13/01/2024                                                                                         -                                                                   0.00                    400,000.00                                         61,087,155.25
+                      09:01:03                                                   1560006875217       5371762510669216
+                                                                                 S1CIB001TE/0000299057/LNK-
+                                                                                 001000000000999105
+                    14/01/2024                       14/01/2024                                                           PRMA CR                       -                                                                   0.00                    610,000.00                                         61,697,155.25
+                      12:05:10                                                   Transf  1560006875217
+                                                                                 5049480000000000 JAKOM     /11592
+                                                                                 /PRM-BANK DKI-HE99105
+                    15/01/2024                       15/01/2024                  biaya listrik        123                 123                           123                                                 20,031,300.00                                      0.00                                    41,665,855.25
+                      08:33:06                                                   MCM InhouseTrf  KE AGUS GUNAWAN
+                                                                                 Transfer Fee         12399102
+                    15/01/2024                       15/01/2024                  20240115BNINIDJA010O0268417299                                         -                                                                   0.00                    400,000.00                                         42,065,855.25
+                      08:34:59                                                   BNINIDJA/WIWIN WINARTI
+                                                                                 170573424199102
+                    15/01/2024                       15/01/2024                                                                                         -                                                                   0.00                    440,000.00                                         42,505,855.25
+                      10:26:23                                                   MCM InhouseTrf  DARI DYAH SITI
+                                                                                 LESTARI 99101
+                    15/01/2024                       15/01/2024                  sewa rumah dinas     123                 123                           123                                                 20,000,000.00                                      0.00                                    22,505,855.25
+                      10:50:25                                                   MCM InhouseTrf  KE INDAH
+                                                                                 WIDYASTUTI Transfer Fee
+                                                                                 12399102
+                    15/01/2024                       15/01/2024                  sewa rmh dnas        123                 123                           123                                                   2,000,000.00                                     0.00                                    20,505,855.25
+                      11:17:06                                                   MCM InhouseTrf  KE INDAH
+                                                                                 WIDYASTUTI Transfer Fee
+                                                                                 12399102
+                    15/01/2024                       15/01/2024                  klinik kf wisma asri 130124              Setor                         -                                                                   0.00                    665,000.00                                         21,170,855.25
+                      12:50:44                                                   Tunai  klinik kf wisma asri 130124
+                                                                                 0715622
+                    15/01/2024                       15/01/2024                  klinik kf wisma asri 120124              Setor                         -                                                                   0.00                    365,000.00                                         21,535,855.25
+                      12:51:13                                                   Tunai  klinik kf wisma asri 120124
+                                                                                 0715622
+                    15/01/2024                       15/01/2024                  IFL BEKASI SURYA RAD BEKASI                                            BEKASI                                                              0.00               41,829,647.00                                           63,365,502.25
+                      16:36:20                                                   BEKASI              MCM InhouseTrf  DARI
+                                                                                 KIMIA FARMA APOTEK Transfer Fee
+                                                                                 BEKASI99102
+                    16/01/2024                       16/01/2024                                                                                         -                                                                   0.00                    405,000.00                                         63,770,502.25
+                      09:33:13                                                   MCM InhouseTrf  DARI DYAH SITI
+                                                                                 LESTARI 99101
+                    16/01/2024                       16/01/2024                  KLINIK KF Wisma Asri 15012024                                          -                                                                   0.00                    740,000.00                                         64,510,502.25
+                      11:55:13                                                   Setor Tunai  KLINIK KF Wisma Asri
+                                                                                 15012024 0715622
+                    16/01/2024                       16/01/2024                  FPP/UMS24/01/S1FRM59                                                   -                                                                   0.00                 1,000,000.00                                          65,510,502.25
+                      13:13:54                                                   MCM InhouseTrf  DARI YAYASAN
+                                                                                 MEDIKA BAHAGIA Transfer Fee
+                                                                                 20240115143094654199102
+                    16/01/2024                       16/01/2024                  BO MG 2 BEKASI       BEKASI                                            BEKASI                                                              0.00               41,839,889.00                                         107,350,391.25
+                      17:04:44                                                   BEKASI              MCM InhouseTrf
+                                                                                                                                                               Page 4 of 12
+                                                                                                                                                 Rekening Koran
+                                                                                                                                           (Account Statement)
+             Periode                                                          : From                                                        01 Jan 2024
+                                                                                 To                                                         31 Jan 2024
+             Account No                                                       : 1560006875217 IDR KIMIA FARMA APOTIK  BO BEKASI
+             Currency                                                         : IDR
+             Branch                                                           : 15626
+                Date & Time                       Value Date                                           Description                                           Reference No.                                     Debit                            Credit                                     Balance
+                                                                                 DARI KIMIA FARMA APOTEK Transfer
+                                                                                 Fee         BEKASI99102
+                    16/01/2024                       16/01/2024                  biaya refresment     123                 123                           123                                                 11,554,000.00                                      0.00                                    95,796,391.25
+                      17:43:55                                                   MCM InhouseTrf  KE YUNEIM SYUKRI
+                                                                                 Transfer Fee         12399102
+                    17/01/2024                       17/01/2024                  20240117BNINIDJA010O0270919805                                         -                                                                   0.00                    400,000.00                                         96,196,391.25
+                      08:27:10                                                   BNINIDJA/WIWIN WINARTI
+                                                                                 130170216199102
+                    17/01/2024                       17/01/2024                  klinik kf wisma asri 16012024                                          -                                                                   0.00                    740,000.00                                         96,936,391.25
+                      11:30:36                                                   Setor Tunai  klinik kf wisma asri
+                                                                                 16012024 0715622
+                    17/01/2024                       17/01/2024                  perbaikan kranggan  123                                                -                                                     2,691,000.00                                     0.00                                    94,245,391.25
+                      16:28:30                                                   CENAIDJA/YANI WARYANI
+                                                                                 20240117BMRIIDJA010O993414408999
+                                                                                 102
+                    17/01/2024                       17/01/2024                  20240117BMRIIDJA010O9934144089                                         -                                                            2,500.00                                  0.00                                    94,242,891.25
+                      16:28:30                                                   99102
+                    17/01/2024                       17/01/2024                  delivery asb         123                 123                           123                                                   6,089,020.00                                     0.00                                    88,153,871.25
+                      16:28:31                                                   MCM InhouseTrf  KE ANUGERAH
+                                                                                 SEJAHTERA BERSAMA Transfer Fee
+                                                                                 12399102
+                    17/01/2024                       17/01/2024                  perbaikan kranggan   123                 123                           123                                                      700,000.00                                    0.00                                    87,453,871.25
+                      16:28:34                                                   MCM InhouseTrf  KE SHINTA YULIZIA
+                                                                                 Transfer Fee         12399102
+                    17/01/2024                       17/01/2024                  keamanan asb         123                 123                           123                                                 40,915,578.00                                      0.00                                    46,538,293.25
+                      16:28:38                                                   MCM InhouseTrf  KE ANUGERAH
+                                                                                 SEJAHTERA BERSAMA Transfer Fee
+                                                                                 12399102
+                    17/01/2024                       17/01/2024                                                           PRMA CR                       -                                                                   0.00                    360,000.00                                         46,898,293.25
+                      18:26:01                                                   Transf  1560006875217
+                                                                                 5260512015467242
+                                                                                 S1ACMB9503/268976    /PRM-M-
+                                                                                 BCA99105
+                    17/01/2024                       17/01/2024                  Anandita KF MGT                                                        -                                                                   0.00                    550,000.00                                         47,448,293.25
+                      20:09:47                                                   MCM InhouseTrf  DARI NANANG
+                                                                                 WIDIYATMOJO Anandita KF MGT99101
+                    17/01/2024                       17/01/2024                  an dira drg kf mgt                                                     -                                                                   0.00                    360,000.00                                         47,808,293.25
+                      22:11:27                                                   MCM InhouseTrf  DARI NURUL ASYIFA
+                                                                                 an dira drg kf mgt99101
+                    18/01/2024                       18/01/2024                                                                                         -                                                                   0.00                    405,000.00                                         48,213,293.25
+                      11:10:12                                                   MCM InhouseTrf  DARI DYAH SITI
+                                                                                 LESTARI 99101
+                    18/01/2024                       18/01/2024                  klinik kf wisma asri 170124              Setor                         -                                                                   0.00                    790,000.00                                         49,003,293.25
+                      12:36:11                                                   Tunai  klinik kf wisma asri 170124
+                                                                                 0715622
+                    18/01/2024                       18/01/2024                  kompensasi jan 2023  123                 123                           123                                                 10,805,000.00                                      0.00                                    38,198,293.25
+                      15:25:28                                                   MCM InhouseTrf  KE FITRIANA ANJANI
+                                                                                 Transfer Fee         12399102
+                                                                                                                                                               Page 5 of 12
+                                                                                                                                                 Rekening Koran
+                                                                                                                                           (Account Statement)
+             Periode                                                          : From                                                        01 Jan 2024
+                                                                                 To                                                         31 Jan 2024
+             Account No                                                       : 1560006875217 IDR KIMIA FARMA APOTIK  BO BEKASI
+             Currency                                                         : IDR
+             Branch                                                           : 15626
+                Date & Time                       Value Date                                           Description                                           Reference No.                                     Debit                            Credit                                     Balance
+                    19/01/2024                       19/01/2024                  20240119BNINIDJA010O0273280311                                         -                                                                   0.00                    400,000.00                                         38,598,293.25
+                      08:40:19                                                   BNINIDJA/WIWIN WINARTI
+                                                                                 130170216199102
+                    19/01/2024                       19/01/2024                  KLINIK KF WISMA ASRI 180124                                            -                                                                   0.00                 1,145,000.00                                          39,743,293.25
+                      12:43:06                                                   Setor Tunai  KLINIK KF WISMA ASRI
+                                                                                 180124 0715622
+                    19/01/2024                       19/01/2024                  IRKF BEKASI                                                            -                                                                   0.00             276,111,798.00                                          315,855,091.25
+                      18:08:34                                                   MCM InhouseTrf  DARI KIMIA FARMA
+                                                                                 APOTEK Transfer Fee99102
+                    19/01/2024                       19/01/2024                  P BERSAMA BEKASI DES                                                   -                                                                   0.00               12,962,349.00                                         328,817,440.25
+                      18:54:01                                                   MCM InhouseTrf  DARI KIMIA FARMA
+                                                                                 DIAGNOSTIKA Transfer Fee
+                                                                                 20240119181766303499102
+                    20/01/2024                       20/01/2024                                                                                         -                                                                   0.00                    405,000.00                                       329,222,440.25
+                      10:01:02                                                   MCM InhouseTrf  DARI DYAH SITI
+                                                                                 LESTARI 99101
+                    20/01/2024                       20/01/2024                  posil pemb listrik   123                 123                           123                                                 70,000,000.00                                      0.00                                  259,222,440.25
+                      10:26:25                                                   MCM InhouseTrf  KE AN NISA AL
+                                                                                 HAKIMA Transfer Fee         12399102
+                    20/01/2024                       20/01/2024                  20240120CENAIDJA010O0228458530                                         -                                                                   0.00                    475,000.00                                       259,697,440.25
+                      15:26:15                                                   CENAIDJA/AMIR ACHMAD INDARTO
+                                                                                 005034162399102
+                    20/01/2024                       20/01/2024                  Gigi Savina                                                            -                                                                   0.00                 2,760,000.00                                        262,457,440.25
+                      16:01:20                                                   MCM InhouseTrf  DARI SUPARMIN Gigi
+                                                                                 Savina99101
+                    20/01/2024                       20/01/2024                                                                                         -                                                                   0.00                      50,000.00                                      262,507,440.25
+                      18:11:34                                                   MCM InhouseTrf  DARI SANDY
+                                                                                 YUDISWARA 99101
+                    22/01/2024                       22/01/2024                  20240122BNINIDJA010O0276595230                                         -                                                                   0.00                    400,000.00                                       262,907,440.25
+                      08:16:44                                                   BNINIDJA/WIWIN WINARTI
+                                                                                 130170216199102
+                    22/01/2024                       22/01/2024                                                                                         -                                                                   0.00                    405,000.00                                       263,312,440.25
+                      09:52:38                                                   MCM InhouseTrf  DARI DYAH SITI
+                                                                                 LESTARI 99101
+                    22/01/2024                       22/01/2024                  klinik KF Wisma Asri 19012024                                          -                                                                   0.00                    375,000.00                                       263,687,440.25
+                      10:48:15                                                   Setor Tunai  klinik KF Wisma Asri
+                                                                                 19012024 0715622
+                    22/01/2024                       22/01/2024                  KLINIK KF Wisma Asri 21012024                                          -                                                                   0.00                    440,000.00                                       264,127,440.25
+                      10:48:44                                                   Setor Tunai  KLINIK KF Wisma Asri
+                                                                                 21012024 0715622
+                    22/01/2024                       22/01/2024                  KLINIK KF Wisma Asri 20012024                                          -                                                                   0.00                    655,000.00                                       264,782,440.25
+                      10:49:11                                                   Setor Tunai  KLINIK KF Wisma Asri
+                                                                                 20012024 0715622
+                    22/01/2024                       22/01/2024                  20240122CENAIDJA010O0236075634                                         -                                                                   0.00                    440,000.00                                       265,222,440.25
+                      18:12:24                                                   CENAIDJA/AMIR ACHMAD INDARTO
+                                                                                 005034162399102
+                    22/01/2024                       22/01/2024                  pemb termin 1,2 aj36 12345                                             12345                                             147,943,165.00                                       0.00                                  117,279,275.25
+                      18:49:46                                                   12345               MCM InhouseTrf  KE
+                                                                                 FAIZAL ZEIN Transfer Fee
+                                                                                 1234599102
+                                                                                                                                                               Page 6 of 12
+                                                                                                                                                 Rekening Koran
+                                                                                                                                           (Account Statement)
+             Periode                                                          : From                                                        01 Jan 2024
+                                                                                 To                                                         31 Jan 2024
+             Account No                                                       : 1560006875217 IDR KIMIA FARMA APOTIK  BO BEKASI
+             Currency                                                         : IDR
+             Branch                                                           : 15626
+                Date & Time                       Value Date                                           Description                                           Reference No.                                     Debit                            Credit                                     Balance
+                    22/01/2024                       22/01/2024                  biaya listrik app    123                 123                           123                                                 29,033,750.00                                      0.00                                    88,245,525.25
+                      18:49:50                                                   MCM InhouseTrf  KE AGUS GUNAWAN
+                                                                                 Transfer Fee         12399102
+                    22/01/2024                       22/01/2024                  P BRSM BEKASI DES T2                                                   -                                                                   0.00               12,962,349.00                                         101,207,874.25
+                      19:31:53                                                   MCM InhouseTrf  DARI KIMIA FARMA
+                                                                                 DIAGNOSTIKA Transfer Fee
+                                                                                 20240122174153158499102
+                    22/01/2024                       22/01/2024                  20240122CENAIDJA010O0236592651                                         -                                                                   0.00                 2,260,000.00                                        103,467,874.25
+                      20:22:34                                                   CENAIDJA/YUYU MUDIANINGSIH
+                                                                                 841584080999102
+                    23/01/2024                       23/01/2024                  KLINIK KF WISMA 220124                                                 -                                                                   0.00                    740,000.00                                       104,207,874.25
+                      12:11:54                                                   Setor Tunai  KLINIK KF WISMA 220124
+                                                                                 0715622
+                    23/01/2024                       23/01/2024                  Gigi kf mgt an pretty                                                  -                                                                   0.00                    260,000.00                                       104,467,874.25
+                      15:00:56                                                   MCM InhouseTrf  DARI AZIZAH
+                                                                                 OKTAFIANI Gigi kf mgt an pretty99101
+                    23/01/2024                       23/01/2024                  pcjgc15-22/1/24      123                 123                           123                                                   2,285,900.00                                     0.00                                  102,181,974.25
+                      17:50:53                                                   MCM InhouseTrf  KE TOMMY BAGUS
+                                                                                 PRABOWO Transfer Fee         12399102
+                    23/01/2024                       23/01/2024                  pemb pt marmoon ind 12345                                              -                                                   40,019,073.00                                      0.00                                    62,162,901.25
+                      17:50:53                                                   CENAIDJA/MARMON INDONESIA PT
+                                                                                 20240123BMRIIDJA010O993442032599
+                                                                                 102
+                    23/01/2024                       23/01/2024                  20240123BMRIIDJA010O9934420325                                         -                                                            2,500.00                                  0.00                                    62,160,401.25
+                      17:50:53                                                   99102
+                    23/01/2024                       23/01/2024                  pc mekarsari 2212024 123                 123                           123                                                      824,200.00                                    0.00                                    61,336,201.25
+                      17:50:57                                                   MCM InhouseTrf  KE AMILIA CITRA
+                                                                                 SARI Transfer Fee         12399102
+                    24/01/2024                       24/01/2024                  20240124CENAIDJA010O0241554605                                         -                                                                   0.00                    440,000.00                                         61,776,201.25
+                      10:46:05                                                   CENAIDJA/AMIR ACHMAD INDARTO
+                                                                                 005034162399102
+                    25/01/2024                       25/01/2024                  20240125BNINIDJA010O0280153696                                         -                                                                   0.00                    400,000.00                                         62,176,201.25
+                      08:09:44                                                   BNINIDJA/WIWIN WINARTI
+                                                                                 130170216199102
+                    25/01/2024                       25/01/2024                                                                                         -                                                                   0.00                    405,000.00                                         62,581,201.25
+                      09:53:16                                                   MCM InhouseTrf  DARI DYAH SITI
+                                                                                 LESTARI 99101
+                    25/01/2024                       25/01/2024                  KLINIK KF Wisma Asri 24012024                                          -                                                                   0.00                 1,030,000.00                                          63,611,201.25
+                      11:37:34                                                   Setor Tunai  KLINIK KF Wisma Asri
+                                                                                 24012024 0715622
+                    25/01/2024                       25/01/2024                                                                                         -                                                                   0.00                    475,000.00                                         64,086,201.25
+                      11:57:45                                                   MCM InhouseTrf  DARI RITA ISKANDAR
+                                                                                 SETYARINI 99101
+                    25/01/2024                       25/01/2024                  sia rwlumbu          123                 123                           123                                                   1,500,000.00                                     0.00                                    62,586,201.25
+                      14:22:00                                                   MCM InhouseTrf  KE PUTRI
+                                                                                 SARAHYANTI Transfer Fee
+                                                                                 12399102
+                                                                                                                                                               Page 7 of 12
+                                                                                                                    Rekening Koran
+                                                                                                                (Account Statement)
+          Periode                                              : From                                           01 Jan 2024
+                                                                 To                                             31 Jan 2024
+          Account No                                          : 1560006875217 IDR KIMIA FARMA APOTIK  BO BEKASI
+          Currency                                            : IDR
+          Branch                                              : 15626
+             Date & Time                 Value Date                               Description                                 Reference No.                           Debit                     Credit                             Balance
+                25/01/2024                 25/01/2024            sia,sipa thi         123                 123             123                                        1,500,000.00                           0.00                             61,086,201.25
+                  14:22:04                                       MCM InhouseTrf  KE WILLY PRASETYA
+                                                                 UTAMA Transfer Fee         12399102
+                25/01/2024                 25/01/2024            sipttk narogong      123                 123             123                                           250,000.00                          0.00                             60,836,201.25
+                  14:22:08                                       MCM InhouseTrf  KE ELA PUJIYANTI
+                                                                 Transfer Fee         12399102
+                25/01/2024                 25/01/2024            sia,sipa cikarang    123                 123             123                                        1,500,000.00                           0.00                             59,336,201.25
+                  14:22:12                                       MCM InhouseTrf  KE MANINDA
+                                                                 KARNELA Transfer Fee         12399102
+                25/01/2024                 25/01/2024            sia cahaya           123                 123             123                                           375,000.00                          0.00                             58,961,201.25
+                  14:22:15                                       MCM InhouseTrf  KE PUTRI
+                                                                 SARAHYANTI Transfer Fee
+                                                                 12399102
+                25/01/2024                 25/01/2024            sia pejuang          123                 123             123                                           375,000.00                          0.00                             58,586,201.25
+                  14:22:19                                       MCM InhouseTrf  KE ANGGIA AENI
+                                                                 Transfer Fee         12399102
+                25/01/2024                 25/01/2024            sia,sipa tambun      123                 123             123                                        1,500,000.00                           0.00                             57,086,201.25
+                  14:22:23                                       MCM InhouseTrf  KE INNA
+                                                                 MUTHMAINNAH Transfer Fee
+                                                                 12399102
+                25/01/2024                 25/01/2024            sipttk jgc           123                 123             123                                           250,000.00                          0.00                             56,836,201.25
+                  14:22:27                                       MCM InhouseTrf  KE NIDA DHIYA
+                                                                 FADHILAH Transfer Fee         12399102
+                25/01/2024                 25/01/2024            sipttk granwis       123                 123             123                                           250,000.00                          0.00                             56,586,201.25
+                  14:22:32                                       MCM InhouseTrf  KE PRESINUR DWI
+                                                                 WASKITO NINGRUM Transfer Fee
+                                                                 12399102
+                25/01/2024                 25/01/2024            lbh pot bjb          123                 123             123                                        1,500,000.00                           0.00                             55,086,201.25
+                  14:56:13                                       MCM InhouseTrf  KE ANNISA NUUR
+                                                                 HASANAH SUPRIATNA Transfer Fee
+                                                                 12399102
+                25/01/2024                 25/01/2024            gaji jan24           123                 123             123                                        3,200,000.00                           0.00                             51,886,201.25
+                  16:38:05                                       MCM InhouseTrf  KE TRIA AMALIA
+                                                                 Transfer Fee         12399102
+                25/01/2024                 25/01/2024            gaji jan24           123                 123             123                                        3,200,000.00                           0.00                             48,686,201.25
+                  16:38:09                                       MCM InhouseTrf  KE NANDA INTAN
+                                                                 VANIA Transfer Fee         12399102
+                25/01/2024                 25/01/2024            gaji jan24           123                 123             123                                        3,200,000.00                           0.00                             45,486,201.25
+                  16:38:13                                       MCM InhouseTrf  KE SALSABILLA
+                                                                 Transfer Fee         12399102
+                25/01/2024                 25/01/2024            gaji jan24           123                 123             123                                        3,500,000.00                           0.00                             41,986,201.25
+                  16:38:17                                       MCM InhouseTrf  KE TARIZHA RISTYA
+                                                                 KUSNADI Transfer Fee         12399102
+                25/01/2024                 25/01/2024            gaji jan24           123                 123             123                                        3,200,000.00                           0.00                             38,786,201.25
+                  16:38:20                                       MCM InhouseTrf  KE VINKA DELYANA
+                                                                 Transfer Fee         12399102
+                25/01/2024                 25/01/2024            gaji jan24           123                 123             123                                        3,200,000.00                           0.00                             35,586,201.25
+                  16:38:24                                       MCM InhouseTrf  KE ANGELITA DYAH
+                                                                                                                                Page 8 of 12
+                                                                                                                                                 Rekening Koran
+                                                                                                                                           (Account Statement)
+             Periode                                                          : From                                                        01 Jan 2024
+                                                                                 To                                                         31 Jan 2024
+             Account No                                                       : 1560006875217 IDR KIMIA FARMA APOTIK  BO BEKASI
+             Currency                                                         : IDR
+             Branch                                                           : 15626
+                Date & Time                       Value Date                                           Description                                           Reference No.                                     Debit                            Credit                                     Balance
+                                                                                 PRAMESTI Transfer Fee         12399102
+                    25/01/2024                       25/01/2024                  gaji jan24           123                 123                           123                                                   3,500,000.00                                     0.00                                    32,086,201.25
+                      16:38:28                                                   MCM InhouseTrf  KE LUSI IRMA
+                                                                                 Transfer Fee         12399102
+                    25/01/2024                       25/01/2024                  gaji jan24           123                 123                           123                                                   3,200,000.00                                     0.00                                    28,886,201.25
+                      16:38:32                                                   MCM InhouseTrf  KE YESSI NITA
+                                                                                 SURYANA Transfer Fee         12399102
+                    25/01/2024                       25/01/2024                  gaji jan24           123                 123                           123                                                   3,200,000.00                                     0.00                                    25,686,201.25
+                      16:38:35                                                   MCM InhouseTrf  KE SYAFA NURUL
+                                                                                 AULIA Transfer Fee         12399102
+                    25/01/2024                       25/01/2024                  gaji jan24           123                 123                           123                                                   3,200,000.00                                     0.00                                    22,486,201.25
+                      16:38:39                                                   MCM InhouseTrf  KE NURAMALIA
+                                                                                 IKHSANTI Transfer Fee         12399102
+                    25/01/2024                       25/01/2024                  gaji jan24           123                 123                           123                                                   3,200,000.00                                     0.00                                    19,286,201.25
+                      16:38:47                                                   MCM InhouseTrf  KE FEBI PUSPITA
+                                                                                 ANGGREINI Transfer Fee
+                                                                                 12399102
+                    25/01/2024                       25/01/2024                  gaji jan24           123                 123                           123                                                   3,200,000.00                                     0.00                                    16,086,201.25
+                      16:38:51                                                   MCM InhouseTrf  KE ESA
+                                                                                 NAFISATULALAWIYAH Transfer Fee
+                                                                                 12399102
+                    25/01/2024                       25/01/2024                  gaji jan24           123                 123                           123                                                   3,500,000.00                                     0.00                                    12,586,201.25
+                      16:38:55                                                   MCM InhouseTrf  KE GERBILA
+                                                                                 SABATINI Transfer Fee         12399102
+                    25/01/2024                       25/01/2024                  gaji jan24           123                 123                           123                                                   3,200,000.00                                     0.00                                      9,386,201.25
+                      16:38:59                                                   MCM InhouseTrf  KE FITA KRISTINA
+                                                                                 APRILIANI Transfer Fee         12399102
+                    25/01/2024                       25/01/2024                  gaji jan24           123                 123                           123                                                   3,200,000.00                                     0.00                                      6,186,201.25
+                      16:39:02                                                   MCM InhouseTrf  KE WELLA SULVITA
+                                                                                 Transfer Fee         12399102
+                    25/01/2024                       25/01/2024                  gaji jan24           123                 123                           123                                                   4,250,000.00                                     0.00                                      1,936,201.25
+                      16:39:06                                                   MCM InhouseTrf  KE SARAH MAUDIA
+                                                                                 Transfer Fee         12399102
+                    25/01/2024                       25/01/2024                  TBHBO BEKASI BKP                                                       -                                                                   0.00                 2,634,970.00                                            4,571,171.25
+                      18:51:33                                                   MCM InhouseTrf  DARI KIMIA FARMA
+                                                                                 APOTEK Transfer Fee
+                                                                                 20240125095561427599102
+                    26/01/2024                       26/01/2024                                                                                         -                                                                   0.00                    440,000.00                                           5,011,171.25
+                      11:44:09                                                   MCM InhouseTrf  DARI RITA ISKANDAR
+                                                                                 SETYARINI 99101
+                    26/01/2024                       26/01/2024                  20240126CENAIDJA010O0252693138                                         -                                                                   0.00                    360,000.00                                           5,371,171.25
+                      18:22:03                                                   CENAIDJA/ALBERT KURNIAWAN
+                                                                                 841525466799102
+                    26/01/2024                       26/01/2024                  tn marto drg kf mgt                                                    -                                                                   0.00                    450,000.00                                           5,821,171.25
+                      21:11:12                                                   MCM InhouseTrf  DARI NURUL ASYIFA
+                                                                                 tn marto drg kf mgt99101
+                                                                                                                                                               Page 9 of 12
+                                                                                                                                                 Rekening Koran
+                                                                                                                                           (Account Statement)
+             Periode                                                          : From                                                        01 Jan 2024
+                                                                                 To                                                         31 Jan 2024
+             Account No                                                       : 1560006875217 IDR KIMIA FARMA APOTIK  BO BEKASI
+             Currency                                                         : IDR
+             Branch                                                           : 15626
+                Date & Time                       Value Date                                           Description                                           Reference No.                                     Debit                            Credit                                     Balance
+                    27/01/2024                       27/01/2024                  Rawat Luka           524373129-                                        524373129-156000687                                                 0.00                    400,000.00                                           6,221,171.25
+                      08:24:55                                                   156000687 524373129-156000687 MCM
+                                                                                 InhouseTrf  DARI FLIPTECH LENTERA
+                                                                                 INSPIRASI PERTIWI Transfer Fee
+                                                                                 524373129-15600068799102
+                    27/01/2024                       27/01/2024                                                                                         -                                                                   0.00                    405,000.00                                           6,626,171.25
+                      10:04:15                                                   MCM InhouseTrf  DARI DYAH SITI
+                                                                                 LESTARI 99101
+                    27/01/2024                       27/01/2024                                                                                         -                                                                   0.00                    440,000.00                                           7,066,171.25
+                      15:12:56                                                   MCM InhouseTrf  DARI RITA ISKANDAR
+                                                                                 SETYARINI 99101
+                    27/01/2024                       27/01/2024                  Dokter Gigi          524687342-156000687                               524687342-156000687                                                 0.00                    870,000.00                                           7,936,171.25
+                      17:41:34                                                   524687342-156000687 MCM InhouseTrf
+                                                                                 DARI FLIPTECH LENTERA INSPIRASI
+                                                                                 PERTIWI Transfer Fee         524687342-
+                                                                                 15600068799102
+                    28/01/2024                       28/01/2024                                                                                         -                                                                   0.00                    415,000.00                                           8,351,171.25
+                      16:00:23                                                   MCM InhouseTrf  DARI RITA ISKANDAR
+                                                                                 SETYARINI 99101
+                    29/01/2024                       29/01/2024                  20240129CENAIDJA010O0260765120                                         -                                                                   0.00                    440,000.00                                           8,791,171.25
+                      10:19:41                                                   CENAIDJA/AMIR ACHMAD INDARTO
+                                                                                 005034162399102
+                    29/01/2024                       29/01/2024                                                                                         -                                                                   0.00                    415,000.00                                           9,206,171.25
+                      14:10:24                                                   MCM InhouseTrf  DARI RITA ISKANDAR
+                                                                                 SETYARINI 99101
+                    29/01/2024                       29/01/2024                  KLINIK KF WISMA ASRI 28.1.24                                           -                                                                   0.00                    830,000.00                                         10,036,171.25
+                      14:36:42                                                   Setor Tunai 15692
+                    29/01/2024                       29/01/2024                  KLINIK KF WISMA ASRI 27.1.24                                           -                                                                   0.00                 1,520,000.00                                          11,556,171.25
+                      14:37:33                                                   Setor Tunai 15692
+                    29/01/2024                       29/01/2024                  KLINIK KF WISMA ASRI 26.1.24                                           -                                                                   0.00                    815,000.00                                         12,371,171.25
+                      14:38:30                                                   Setor Tunai 15692
+                    29/01/2024                       29/01/2024                  delivery/dus tokped  delivery/dus tokped                               delivery/dus tokped                                      800,000.00                                    0.00                                    11,571,171.25
+                      16:47:02                                                   delivery/dus tokped MCM InhouseTrf  KE
+                                                                                 DINY Transfer Fee         delivery/dus
+                                                                                 tokped99102
+                    29/01/2024                       29/01/2024                  Bekasi12             123                 123                           123                                                   4,000,000.00                                     0.00                                      7,571,171.25
+                      16:47:06                                                   MCM InhouseTrf  KE DINY Transfer Fee
+                                                                                 12399102
+                    29/01/2024                       29/01/2024                                                                                         -                                                                   0.00                 3,238,469.00                                          10,809,640.25
+                      17:05:49                                                   MCM InhouseTrf  DARI UNI ERNAWATI
+                                                                                 99101
+                    29/01/2024                       29/01/2024                  POT GAJI BEKASI                                                        -                                                                   0.00               48,882,283.00                                           59,691,923.25
+                      18:49:58                                                   MCM InhouseTrf  DARI KIMIA FARMA
+                                                                                 APOTEK Transfer Fee99102
+                    29/01/2024                       29/01/2024                  P BERSAMA BEKASI T3                                                    -                                                                   0.00               12,962,349.00                                           72,654,272.25
+                      19:51:00                                                   MCM InhouseTrf  DARI KIMIA FARMA
+                                                                                 DIAGNOSTIKA Transfer Fee
+                                                                                 20240129193068520599102
+                                                                                                                                                             Page 10 of 12
+                                                                                                                                                 Rekening Koran
+                                                                                                                                           (Account Statement)
+             Periode                                                          : From                                                        01 Jan 2024
+                                                                                 To                                                         31 Jan 2024
+             Account No                                                       : 1560006875217 IDR KIMIA FARMA APOTIK  BO BEKASI
+             Currency                                                         : IDR
+             Branch                                                           : 15626
+                Date & Time                       Value Date                                           Description                                           Reference No.                                     Debit                            Credit                                     Balance
+                    29/01/2024                       29/01/2024                                                                                         -                                                                   0.00                    840,000.00                                         73,494,272.25
+                      20:45:20                                                   1560006875217       5264223112413933
+                                                                                 S1CIB001TE/0000252858/LNK-
+                                                                                 001000000000999105
+                    30/01/2024                       30/01/2024                                                                                         -                                                                   0.00                    405,000.00                                         73,899,272.25
+                      09:34:55                                                   MCM InhouseTrf  DARI DYAH SITI
+                                                                                 LESTARI 99101
+                    30/01/2024                       30/01/2024                                                                                         -                                                                   0.00                    415,000.00                                         74,314,272.25
+                      12:52:26                                                   MCM InhouseTrf  DARI RITA ISKANDAR
+                                                                                 SETYARINI 99101
+                    30/01/2024                       30/01/2024                  KLINIK KF WISMA ASRI 290124                                            -                                                                   0.00                 1,455,000.00                                          75,769,272.25
+                      13:49:08                                                   Setor Tunai  KLINIK KF WISMA ASRI
+                                                                                 290124 0715622
+                    30/01/2024                       30/01/2024                  pot bjb              123                 Online Trf                    -                                                   25,540,784.00                                      0.00                                    50,228,488.25
+                      15:37:57                                                   236846 0325199933360 Transfer Fee
+                                                                                 12399102KIMIA FARMA APOTIK
+                    30/01/2024                       30/01/2024                  Transfer Fee         123                 Transfer                      -                                                            6,500.00                                  0.00                                    50,221,988.25
+                      15:37:57                                                   Fee 99102
+                    30/01/2024                       30/01/2024                  pot ykk              123                 123                           123                                                   5,478,000.00                                     0.00                                    44,743,988.25
+                      15:37:57                                                   MCM InhouseTrf  KE AGUS GUNAWAN
+                                                                                 Transfer Fee         12399102
+                    30/01/2024                       30/01/2024                  biaya kso des23     123                                                -                                                     1,520,733.00                                     0.00                                    43,223,255.25
+                      15:38:01                                                   CENAIDJA/KOPERASI SEKUNDER ISI
+                                                                                 20240130BMRIIDJA010O993478366999
+                                                                                 102
+                    30/01/2024                       30/01/2024                  pot koperasi         123                 123                           123                                                 15,804,970.00                                      0.00                                    27,418,285.25
+                      15:38:01                                                   MCM InhouseTrf  KE KOPERASI
+                                                                                 KONSUMEN KARYAWAN KIMIA FARM
+                                                                                 Transfer Fee         12399102
+                    30/01/2024                       30/01/2024                  20240130BMRIIDJA010O9934783669                                         -                                                            2,500.00                                  0.00                                    27,415,785.25
+                      15:38:01                                                   99102
+                    30/01/2024                       30/01/2024                  pot fiadifa          123                 123                           123                                                   1,105,000.00                                     0.00                                    26,310,785.25
+                      15:38:05                                                   MCM InhouseTrf  KE ERLINA PUTRI
+                                                                                 UTAMI Transfer Fee         12399102
+                    31/01/2024                       31/01/2024                  20240131BNINIDJA010O0288141191                                         -                                                                   0.00                    390,000.00                                         26,700,785.25
+                      08:23:28                                                   BNINIDJA/WIWIN WINARTI
+                                                                                 130170216199102
+                    31/01/2024                       31/01/2024                  klinik KF Wisma Asri 30012024                                          -                                                                   0.00                    655,000.00                                         27,355,785.25
+                      12:12:30                                                   Setor Tunai  klinik KF Wisma Asri
+                                                                                 30012024 0715622
+                    31/01/2024                       31/01/2024                                                                                         -                                                                   0.00                    415,000.00                                         27,770,785.25
+                      14:08:36                                                   MCM InhouseTrf  DARI RITA ISKANDAR
+                                                                                 SETYARINI 99101
+                    31/01/2024                       31/01/2024                  20240131BRINIDJA010O0240471773                                         -                                                                   0.00                    440,000.00                                         28,210,785.25
+                      15:28:47                                                   BRINIDJA/EMMA RATNAFURI
+                                                                                 72920103526553299102
+                    31/01/2024                       31/01/2024                  perbaikan mobil     123                                                -                                                        300,000.00                                    0.00                                    27,910,785.25
+                      16:55:06                                                   CENAIDJA/ZAINAL ABIDIN
+                                                                                 20240131BMRIIDJA010O993486484
+                                                                                                                                                             Page 11 of 12
+                                                                                                                            Rekening Koran
+                                                                                                                       (Account Statement)
+           Periode                                                 : From                                               01 Jan 2024
+                                                                     To                                                 31 Jan 2024
+           Account No                                              : 1560006875217 IDR KIMIA FARMA APOTIK  BO BEKASI
+           Currency                                                : IDR
+           Branch                                                  : 15626
+             Date & Time                   Value Date                                   Description                                   Reference No.                              Debit                       Credit                               Balance
+                                                                      599102
+                 31/01/2024                   31/01/2024              20240131BMRIIDJA010O9934864845                              -                                                   2,500.00                            0.00                               27,908,285.25
+                   16:55:06                                           99102
+                 31/01/2024                   31/01/2024              pc jgc 08012024      123                 123                123                                           4,934,400.00                              0.00                               22,973,885.25
+                   16:55:07                                           MCM InhouseTrf  KE TOMMY BAGUS
+                                                                      PRABOWO Transfer Fee         12399102
+                 31/01/2024                   31/01/2024              perbaikan mobil     123                                     -                                             2,100,000.00                              0.00                               20,873,885.25
+                   16:55:10                                           CENAIDJA/AUTO MITRATAMA ABADI
+                                                                      PT
+                                                                      20240131BMRIIDJA010O993486485099
+                                                                      102
+                 31/01/2024                   31/01/2024              20240131BMRIIDJA010O9934864850                              -                                                   2,500.00                            0.00                               20,871,385.25
+                   16:55:10                                           99102
+                 31/01/2024                   31/01/2024              pc thi 29012024      123                 123                123                                              912,000.00                             0.00                               19,959,385.25
+                   16:55:11                                           MCM InhouseTrf  KE NURHIDA
+                                                                      MARTYA YUPITASARI Transfer Fee
+                                                                      12399102
+                 31/01/2024                   31/01/2024                                                       Biaya Adm          -                                                  25,000.00                            0.00                               19,934,385.25
+                   23:59:00                                           15626
+                 31/01/2024                   31/01/2024                                                       Bunga 15626        -                                                         0.00                  38,838.05                                  19,973,223.30
+                   23:59:00
+                 31/01/2024                   31/01/2024                                                       Pajak 15626        -                                                   7,767.61                            0.00                               19,965,455.69
+                   23:59:00
+                                          No of Credit                                                                                      89
+                                          Total Amount Credited                                                       733,046,172.05
+                                          No of Debit                                                                                       84
+                                          Total Amount Debited                                                        736,377,964.61
+                                          Closing Balance                                                               19,965,455.69
+                                                                                                                                      Page 12 of 12
